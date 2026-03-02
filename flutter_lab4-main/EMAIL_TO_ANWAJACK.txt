@@ -1,0 +1,14 @@
+To: anwajack.10530@gmail.com
+Subject: First commit - Bookstore app
+
+Hi,
+
+I've updated the Flutter project and created a first commit with a responsive bookstore UI (grid, detail panel, buy button).
+
+Repository: https://github.com/anwakok/flutter_lab4.git
+Local path: c:\Users\anwaj\Downloads\lab4-main\lab4-main
+
+Please verify and let me know if you want any further changes.
+
+Thanks,
+[Your Name]
